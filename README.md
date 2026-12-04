@@ -11,6 +11,6 @@
 
 5 . mkdir -p tg_bot &amp;&amp; cd tg_bot &amp;&amp; nano bot.py 
 
-6.    ....... 
+6 .    ......#***#**. 
 
-7. python bot.py
+7 . python bot.py
